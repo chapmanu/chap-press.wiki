@@ -3,9 +3,9 @@
 
 ***
 
-1. Resources
-2. Troubleshooting
-3. Guides
+1. [Resources](#resources)
+2. [Troubleshooting](#troubleshooting)
+3. [Guides](#guides)
 
 ***
 
