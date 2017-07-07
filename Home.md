@@ -1,21 +1,22 @@
 # Chap-Press Wiki
+![Chapman University Icon](https://lh6.googleusercontent.com/-xjKILZ1T-SU/AAAAAAAAAAI/AAAAAAAAABM/LIV9e83wI40/s0-c-k-no-ns/photo.jpg)
+
+
+## About
 #### Welcome to the Chap-press wiki!
-
-![Chapman University Icon](https://plus.google.com/photos/112412382370481463024/albums/profile/5672824431968320946)
-
-About
-This is a general reference guide for the Chap-press project for the Chapman University
+This is a general reference guide for the Chap-press **WordPress project** for the WIM department at Chapman University.
 
 ***
 
 1. [Resources](#resources)
-2. [Troubleshooting](#troubleshooting)
-3. [Guides](#guides)
+2. [Guides](#guides)
+3. [Troubleshooting](#troubleshooting)
+
 
 ***
 
 
-### Resources
+## Resources
 
 **Documentation**
   
@@ -49,5 +50,7 @@ This is a general reference guide for the Chap-press project for the Chapman Uni
 		Homebrew is the easiest and most flexible way to install the UNIX tools Apple didn’t include 			with macOS.
 		https://brew.sh/
 
-Troubleshooting
-Guides
+## Guides
+
+## Troubleshooting
+
