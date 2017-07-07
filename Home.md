@@ -1,6 +1,11 @@
 # Chap-Press Wiki
 #### Welcome to the Chap-press wiki!
 
+![Chapman University Icon](https://plus.google.com/photos/112412382370481463024/albums/profile/5672824431968320946)
+
+About
+This is a general reference guide for the Chap-press project for the Chapman University
+
 ***
 
 1. [Resources](#resources)
