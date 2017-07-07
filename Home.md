@@ -44,13 +44,45 @@ This is a general reference guide for the Chap-press **WordPress project** for t
 *This page describes the various debugging tools in WordPress, which comes with specific debug systems that is standard among the core, plugins and themes. https://codex.wordpress.org/Debugging_in_WordPress
 
 **Wordpress Command Line**
-		The command-line interface for Wordpress where you can update plugins, configure 				multisite installs and much more, without using a web browser.
-		http://wp-cli.org/
-	Homebrew
-		Homebrew is the easiest and most flexible way to install the UNIX tools Apple didn’t include 			with macOS.
-		https://brew.sh/
+*The command-line interface for Wordpress where you can update plugins, configure 				multisite installs and much more, without using a web browser. http://wp-cli.org/
+**Homebrew**
+*Homebrew is the easiest and most flexible way to install the UNIX tools Apple didn’t include with macOS. https://brew.sh/
+
 
 ## Guides
+
+### Installing Wordpress with the command line
+  This assumes you have homebrew & wp-cli installed, & navigated to desired directory.
+
+***
+
+Download Current Wordpress
+
+1. `wp core download`
+
+Generates config file
+
+2.`wp core config --dbname=chappress_dev --dbuser=chappress --dbpass=chappress`
+
+3.`chmod 644 wp-config.php`
+
+Remove sample file
+
+4.`rm wp-config-sample.php`
+
+Create a copy of generated config file
+
+5. `cp -v wp-config.php wp-config.php-dist`
+
+Wordpress Install
+
+6. `wp core install --url=http://localhost:8000/ --title=Chappress-blog --admin_user=chappress-user --admin_password=chappress --admin_email=chappress@gmail.com`
+
+Login
+
+7. `http://localhost:8000/wp-admin/`
+*without logging in, it doesn't show the admin panel (just the site)
+
 
 ## Troubleshooting
 
