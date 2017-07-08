@@ -2,6 +2,8 @@
 ![Chapman University Icon](https://lh6.googleusercontent.com/-xjKILZ1T-SU/AAAAAAAAAAI/AAAAAAAAABM/LIV9e83wI40/s0-c-k-no-ns/photo.jpg)
 
 
+***
+
 ## About
 #### Welcome to the Chap-press wiki!
 This is a general reference guide for the Chap-press **WordPress project** for the WIM department at Chapman University.
@@ -15,6 +17,39 @@ This is a general reference guide for the Chap-press **WordPress project** for t
 
 ***
 
+## Guides
+
+### Installing Wordpress with the command line
+  This assumes you have homebrew & wp-cli installed, & navigated to desired directory.
+
+Download Current Wordpress
+
+1. `wp core download`
+
+Generates config file
+
+2. `wp core config --dbname=chappress_dev --dbuser=chappress --dbpass=chappress`
+
+3. `chmod 644 wp-config.php`
+
+Remove sample file
+
+4. `rm wp-config-sample.php`
+
+Create a copy of generated config file
+
+5. `cp -v wp-config.php wp-config.php-dist`
+
+Wordpress Install
+
+6. `wp core install --url=http://localhost:8000/ --title=Chappress-blog --admin_user=chappress-user --admin_password=chappress --admin_email=chappress@gmail.com`
+
+Login
+
+7. `http://localhost:8000/wp-admin/`
+*without logging in, it doesn't show the admin panel (just the site)
+
+***
 
 ## Resources
 
@@ -48,41 +83,7 @@ This is a general reference guide for the Chap-press **WordPress project** for t
 **Homebrew**
 *Homebrew is the easiest and most flexible way to install the UNIX tools Apple didn’t include with macOS. https://brew.sh/
 
-
-## Guides
-
-### Installing Wordpress with the command line
-  This assumes you have homebrew & wp-cli installed, & navigated to desired directory.
-
 ***
-
-Download Current Wordpress
-
-1. `wp core download`
-
-Generates config file
-
-2.`wp core config --dbname=chappress_dev --dbuser=chappress --dbpass=chappress`
-
-3.`chmod 644 wp-config.php`
-
-Remove sample file
-
-4.`rm wp-config-sample.php`
-
-Create a copy of generated config file
-
-5. `cp -v wp-config.php wp-config.php-dist`
-
-Wordpress Install
-
-6. `wp core install --url=http://localhost:8000/ --title=Chappress-blog --admin_user=chappress-user --admin_password=chappress --admin_email=chappress@gmail.com`
-
-Login
-
-7. `http://localhost:8000/wp-admin/`
-*without logging in, it doesn't show the admin panel (just the site)
-
 
 ## Troubleshooting
 
