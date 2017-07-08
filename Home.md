@@ -109,15 +109,15 @@ Just copy the text below and save as a .sh file (e.g. "startServer.sh") and run 
 
 **Debugging**
 
-*This page describes the various debugging tools in WordPress, which comes with specific debug systems that is standard among the core, plugins and themes. https://codex.wordpress.org/Debugging_in_WordPress
+* This page describes the various debugging tools in WordPress, which comes with specific debug systems that is standard among the core, plugins and themes. https://codex.wordpress.org/Debugging_in_WordPress
 
 **Wordpress Command Line**
 
-*The command-line interface for Wordpress where you can update plugins, configure multisite installs and much more, without using a web browser. http://wp-cli.org/
+* The command-line interface for Wordpress where you can update plugins, configure multisite installs and much more, without using a web browser. http://wp-cli.org/
 
 **Homebrew**
 
-*Homebrew is the easiest and most flexible way to install the UNIX tools Apple didn’t include with macOS. https://brew.sh/
+* Homebrew is the easiest and most flexible way to install the UNIX tools Apple didn’t include with macOS. https://brew.sh/
 
 ***
 
