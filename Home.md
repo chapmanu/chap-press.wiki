@@ -10,10 +10,9 @@ This is a general reference guide for the Chap-press **WordPress project** for t
 
 ***
 
-1. [Resources](#resources)
-2. [Guides](#guides)
-3. [Troubleshooting](#troubleshooting)
-
+1. [Guides](#guides)
+2. [Troubleshooting](#troubleshooting)
+3. [Resources](#resources)
 
 ***
 
