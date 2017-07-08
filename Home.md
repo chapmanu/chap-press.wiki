@@ -11,8 +11,8 @@ This is a general reference guide for the Chap-press **WordPress project** for t
 ***
 
 1. [Guides](#guides)
-2. [Troubleshooting](#troubleshooting)
-3. [Resources](#resources)
+2. [Resources](#resources)
+3. [Troubleshooting](#troubleshooting)
 
 ***
 
