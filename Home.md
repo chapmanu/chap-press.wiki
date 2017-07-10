@@ -53,7 +53,7 @@ This is a general reference guide for the Chap-press **WordPress project** for t
 
 ### PHP Server Script
 
-This is simple bash script to easily run the PHP Built-In Server without having to retype everything.
+This is a simple bash script to easily run the PHP Built-In Server without having to retype everything.
 
 Side Note: The `ROUTER` & `INIFILE` are optional and can be removed if those aren't needed. 
 
