@@ -97,14 +97,6 @@ composer --version
 ```
 
 ## Automated Testing
-### Table of Contents ###
-
-* [Introduction](#introduction)
-* [Requirements](#requirements)
-* [Directories](#directories)
-* [Testing Suites](#testing-suites)
-* [Database Dump](#database-dump)
-
 ### Introduction ###
 
 **Codeception**
