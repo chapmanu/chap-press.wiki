@@ -11,7 +11,15 @@ This is a general reference guide for the Chap-press **WordPress project** for t
 ***
 
 1. [Guides](#guides)
+    - [Installing Wordpress with the command line](#installing-wordpress-with-the-command-line)
+    - [PHP Server Script](#php-server-script)
+    - [Install Composer](#install-composer)
 2. [Automated Testing](#automated-testing)
+    - [Introduction](#introduction)
+    - [Requirements](#requirements)
+    - [Directories](#directories)
+    - [Testing Suites](#testing-suites)
+    - [Database Dump](#database-dump)
 3. [Resources](#resources)
 4. [Troubleshooting](#troubleshooting)
 
