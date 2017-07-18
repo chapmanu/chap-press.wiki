@@ -10,6 +10,8 @@ This is a general reference guide for the Chap-press **WordPress project** for t
 
 ***
 
+## Table of Contents
+
 1. [Guides](#guides)
     - [Installing Wordpress with the command line](#installing-wordpress-with-the-command-line)
     - [PHP Server Script](#php-server-script)
@@ -58,8 +60,6 @@ This is a general reference guide for the Chap-press **WordPress project** for t
 7. `http://localhost:8000/wp-admin/`
 *without logging in, it doesn't show the admin panel (just the site)
 
----
-
 ### PHP Server Script
 
 This is a simple bash script to easily run the PHP Built-In Server without having to retype everything.
@@ -95,6 +95,8 @@ brew update
 brew install composer
 composer --version
 ```
+
+***
 
 ## Automated Testing
 ### Introduction ###
@@ -156,6 +158,8 @@ tests/_output  --> Output log & Reports
 A database dump for MySQL should be created in order for the development/source WordPress database to be reloaded after all tests have been done.  This way it can cleanup the database between tests by loading the database dump. This will automatically be done by the WPDb module and it is configured to do so. 
 
 The directory for the dump is: `tests/_data/dump.sql`.
+
+***
 
 ## Resources
 
