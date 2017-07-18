@@ -161,46 +161,33 @@ The directory for the dump is: `tests/_data/dump.sql`.
 
 **Documentation**
   
- * Wordpress Codex: an online manual for WordPress and a living repository for WordPress information and documentation. https://codex.wordpress.org/
+* [Wordpress Codex](https://codex.wordpress.org/): an online manual for WordPress and a living repository for WordPress information and documentation. 
 
-**Forum**
-  
- * A variety of resources and categories for support (i.e. installation, accessibility, networking, etc.) https://wordpress.org/support/
+* [Forum](https://wordpress.org/support/): A variety of resources and categories for support (i.e. installation, accessibility, networking, etc.)
 
-**Theme Handbook**
+* [Theme Handbook](https://developer.wordpress.org/themes/): WordPress Theme Developer Handbook.
 
-* WordPress Theme Developer Handbook. https://developer.wordpress.org/themes/
+* [Best Practices](https://make.wordpress.org/core/handbook/best-practices/coding-standards/): A series of best practices to help keep WordPress code clean and well documented.
 
-**Best Practices**
+* [Environment Setup](https://developer.wordpress.org/themes/getting-started/setting-up-a-development-environment/): Configuring a local environment to work on your WordPress theme.
 
-* A series of best practices to help keep WordPress code clean and well documented. https://make.wordpress.org/core/handbook/best-practices/coding-standards/
+* [Installing A Server](https://make.wordpress.org/core/handbook/tutorials/installing-a-local-server/): Tutorials for the process of installing one of the four local server programs.
+	
+* [Installing WordPress](https://codex.wordpress.org/Installing_WordPress): One page installation guide in a 5-step process. 
 
-**Environment Setup**
+* [Debugging](https://codex.wordpress.org/Debugging_in_WordPress): This page describes the various debugging tools in WordPress, which comes with specific debug systems that is standard among the core, plugins and themes. 
 
-* Configuring a local environment to work on your WordPress theme. https://developer.wordpress.org/themes/getting-started/setting-up-a-development-				environment/
+* [Wordpress Command Line](http://wp-cli.org/): The command-line interface for Wordpress where you can update plugins, configure multisite installs and much more, without using a web browser.
 
-**Installing Wordpress**
+* [Homebrew](https://brew.sh/): Homebrew is the easiest and most flexible way to install the UNIX tools Apple didn’t include with macOS.
 
-* Tutorials for the process of installing one of the four local server programs. https://make.wordpress.org/core/handbook/tutorials/installing-a-local-server/
-		
-* One page installation guide in a 5-step process. https://codex.wordpress.org/Installing_WordPress
+* [Composer](https://getcomposer.org/): A tool for dependency management in PHP. 
 
-**Debugging**
+* [Codeception](http://codeception.com/): Codeception collects and shares best practices and solutions for testing PHP web applications.
 
-* This page describes the various debugging tools in WordPress, which comes with specific debug systems that is standard among the core, plugins and themes. https://codex.wordpress.org/Debugging_in_WordPress
+* [Codeception for Wordpress](http://codeception.com/for/wordpress): Codeception package for testing WordPress.
 
-**Wordpress Command Line**
-
-* The command-line interface for Wordpress where you can update plugins, configure multisite installs and much more, without using a web browser. http://wp-cli.org/
-
-**Homebrew**
-
-* Homebrew is the easiest and most flexible way to install the UNIX tools Apple didn’t include with macOS. https://brew.sh/
-
-* [Composer](https://getcomposer.org/)
-* [Codeception](http://codeception.com/)
-* [Codeception for Wordpress](http://codeception.com/for/wordpress)
-* [Wp-browser](https://github.com/lucatume/wp-browser)  
+* [Wp-browser](https://github.com/lucatume/wp-browser): Github source for Wp-browser.  
 
 ***
 
