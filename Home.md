@@ -11,8 +11,9 @@ This is a general reference guide for the Chap-press **WordPress project** for t
 ***
 
 1. [Guides](#guides)
-2. [Resources](#resources)
-3. [Troubleshooting](#troubleshooting)
+2. [Automated Testing](#automated-testing)
+3. [Resources](#resources)
+4. [Troubleshooting](#troubleshooting)
 
 ***
 
@@ -79,6 +80,83 @@ Just copy the text below and save as a .sh file (e.g. "startServer.sh") and run 
 >fi
 >$PHP -S $HOST:$PORT -c $INIFILE -t $DOCROOT $ROUTER
 
+### Install Composer
+
+```
+brew update
+brew install composer
+composer --version
+```
+
+## Automated Testing
+### Table of Contents ###
+
+* [Introduction](#introduction)
+* [Requirements](#requirements)
+* [Directories](#directories)
+* [Testing Suites](#testing-suites)
+* [Database Dump](#database-dump)
+
+### Introduction ###
+
+**Codeception**
+
+Codeception is an all-purpose testing framework for PHP. Codeception tests are written in the scenario driven manner and are very simple to write, read, and maintain. It can run acceptance, functional, unit tests, keeping all them inside one framework. As well, it is built on top of PHPUnit and is able to execute its tests.
+
+**Wp-Browser**
+
+WP-browser is a package built for using Codeception with WordPress. It uses a specific set of extensions to ease WordPress testing. This includes WordPress defined functions, constants, classes and methods in any test. This package will generate the `vendor` folder with numerous packages and dependencies Codeception and WPBrowser uses. See the [modules](https://github.com/lucatume/wp-browser#modules) for more specific information. 
+
+### Requirements
+
+* Composer (1.4.2)
+* Wp-Browser (1.21) _//Wp-Browser will install the latest Codeception_
+* Codeception (2.3.4)
+
+### Directories ###
+ 
+For ease of use, the interactive setup has already been initiated and configured. The setup created the test folders and suite information related to your local WordPress setup.  A sample of each unit test has been included to demonstrate how Codeception for WordPress runs. This test scaffolding is already included in this repository:
+
+```
+|-- tests
+    |-- _data
+    |-- _output
+    |-- _support
+    |-- acceptance
+    |-- functional
+    |-- unit
+    |-- wpunit
+    `-- acceptance.suite.yml
+    `-- functional.suite.yml
+    `-- unit.suite.yml
+    `-- wpunit.suite.yml  
+```
+
+This directory contains the main folders you will work with. These are the `unit`, `wpunit`, `functional` and `acceptance` folders. These are known as your test suites. Each suite contains a  configuration file ( `[testType].suite.yml` ) that already contains the necessary information such as MySQL database, localhost, and WordPress Path. Please verify the configuration settings in these files if there are any errors.
+
+The other directories contain:
+
+```
+tests/_data    --> Fixture data and MySQL database backup
+tests/_support --> Support code & helper functions
+tests/_output  --> Output log & Reports
+```
+
+### Testing Suites ###
+
+**[Acceptance Tests](http://codeception.com/docs/03-AcceptanceTests)** - Reproduces user's actions in a scenario in clear and direct syntax.
+
+**[Functional Tests](http://codeception.com/docs/04-FunctionalTests)** - Handles end-to-end interactions with Wordpress based modules (WordPress & WPDb).
+
+**[Unit Tests](http://codeception.com/docs/05-UnitTests)** - Codeception uses PHPUnit as a backend for running its tests. Thus, any PHPUnit test can be added to a Codeception test suite and then executed.
+
+**[WPUnit](http://codeception.com/for/wordpress)** - Wordpress Unit tests are integration tests that check how components work inside WordPress.  WPLoader is a module that  loads, installs and configures a fresh WordPress installation before each test method runs. This has been enabled and configured inside `wpunit.suite.yml` file. 
+
+### Database Dump ###
+A database dump for MySQL should be created in order for the development/source WordPress database to be reloaded after all tests have been done.  This way it can cleanup the database between tests by loading the database dump. This will automatically be done by the WPDb module and it is configured to do so. 
+
+The directory for the dump is: `tests/_data/dump.sql`.
+
 ## Resources
 
 **Documentation**
@@ -118,6 +196,11 @@ Just copy the text below and save as a .sh file (e.g. "startServer.sh") and run 
 **Homebrew**
 
 * Homebrew is the easiest and most flexible way to install the UNIX tools Apple didn’t include with macOS. https://brew.sh/
+
+* [Composer](https://getcomposer.org/)
+* [Codeception](http://codeception.com/)
+* [Codeception for Wordpress](http://codeception.com/for/wordpress)
+* [Wp-browser](https://github.com/lucatume/wp-browser)  
 
 ***
 
