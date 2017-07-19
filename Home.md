@@ -197,9 +197,9 @@ codecept run acceptance
 
 <br/>
 
-###Common Methods###:
+###Common Methods:
 
-```
+
 `$I->amOnPage('/wp-login.php');`
 `$I->see('Dashboard');`
 `$I->click('Posts');`
@@ -208,7 +208,7 @@ codecept run acceptance
 `$I->expect('submitted post was added to a list');`
 `$I->seeElement('nav');`
 `$I->seeInCurrentUrl('/wp-admin');`
-```
+
 
 <br/>
 
