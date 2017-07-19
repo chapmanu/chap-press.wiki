@@ -197,6 +197,21 @@ codecept run acceptance
 
 <br/>
 
+###Common Methods###:
+
+```
+`$I->amOnPage('/wp-login.php');`
+`$I->see('Dashboard');`
+`$I->click('Posts');`
+`$I->loginAsAdmin();`
+`$I->amGoingTo('submit a post');`
+`$I->expect('submitted post was added to a list');`
+`$I->seeElement('nav');`
+`$I->seeInCurrentUrl('/wp-admin');`
+```
+
+<br/>
+
 ### Database Dump ###
 A database dump for MySQL should be created in order for the development/source WordPress database to be reloaded after all tests have been done.  This way it can cleanup the database between tests by loading the database dump. This will automatically be done by the WPDb module and it is configured to do so. 
 
