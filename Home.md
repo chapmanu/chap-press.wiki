@@ -161,11 +161,13 @@ tests/_output  --> Output log & Reports
 
 Task: Create a user based task with the cept format. Cept is a simple format for writing a test. It is written as line-by-line instructions for the task.
 
-- **Execute** `codecept g:cept acceptance "Name for Test"`
+- **Execute**: 
 
+```
+`codecept g:cept acceptance "Name for Test"`
 #generates the test
 #File located at: `/acceptance/` directory
-
+```
 - **Start with**:
 
 `$I = new AcceptanceTester($scenario);`
@@ -174,7 +176,7 @@ Task: Create a user based task with the cept format. Cept is a simple format for
 
 `$I->wantTo('login as an Admin');`
 
-- **Write out test* using simple predefined methods:
+- **Write out test** using simple predefined methods:
 
 ```
 $I->amOnPage('/wp-login.php');
@@ -185,7 +187,9 @@ $I->see('Dashboard');
 $I->click('Posts');
 ```
 
-- **Execute** 'codecept run acceptance'
+- **Execute**: 
+`codecept run acceptance`
+`#Make sure local server is running`
 
 **Test outcome** will be shown in terminal 
 
