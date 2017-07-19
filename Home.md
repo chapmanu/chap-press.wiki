@@ -197,17 +197,25 @@ codecept run acceptance
 
 <br/>
 
-###Common Methods:
+**Common Methods**:
 
+```
+$I->amOnPage('/wp-login.php');
 
-`$I->amOnPage('/wp-login.php');`
-`$I->see('Dashboard');`
-`$I->click('Posts');`
-`$I->loginAsAdmin();`
-`$I->amGoingTo('submit a post');`
-`$I->expect('submitted post was added to a list');`
-`$I->seeElement('nav');`
-`$I->seeInCurrentUrl('/wp-admin');`
+$I->see('Dashboard');
+
+$I->click('Posts');
+
+$I->loginAsAdmin();
+
+$I->amGoingTo('submit a post');
+
+$I->expect('submitted post was added to a list');
+
+$I->seeElement('nav');
+
+$I->seeInCurrentUrl('/wp-admin');
+```
 
 
 <br/>
