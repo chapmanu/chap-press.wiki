@@ -21,6 +21,7 @@ This is a general reference guide for the Chap-press **WordPress project** for t
     - [Requirements](#requirements)
     - [Directories](#directories)
     - [Testing Suites](#testing-suites)
+    - [Create A Test](#create-a-test)
     - [Database Dump](#database-dump)
 3. [Resources](#resources)
 4. [Troubleshooting](#troubleshooting)
@@ -154,7 +155,39 @@ tests/_output  --> Output log & Reports
 
 **[Unit Tests](http://codeception.com/docs/05-UnitTests)** - Codeception uses PHPUnit as a backend for running its tests. Thus, any PHPUnit test can be added to a Codeception test suite and then executed.
 
-**[WPUnit](http://codeception.com/for/wordpress)** - Wordpress Unit tests are integration tests that check how components work inside WordPress.  WPLoader is a module that  loads, installs and configures a fresh WordPress installation before each test method runs. This has been enabled and configured inside `wpunit.suite.yml` file. 
+**[WPUnit](http://codeception.com/for/wordpress)** - Wordpress Unit tests are integration tests that check how components work inside WordPress.  WPLoader is a module that  loads, installs and configures a fresh WordPress installation before each test method runs. This has been enabled and configured inside `wpunit.suite.yml` file.
+
+### Create A Test
+
+Task: Create a user based task with the cept format. Cept is a simple format for writing a test. It is written as line-by-line instructions for the task.
+
+- **Execute** `codecept g:cept acceptance "Name for Test"`
+
+#generates the test
+#File located at: `/acceptance/` directory
+
+- **Start with**:
+
+`$I = new AcceptanceTester($scenario);`
+
+- **Declare intention for task**:
+
+`$I->wantTo('login as an Admin');`
+
+- **Write out test* using simple predefined methods:
+
+```
+$I->amOnPage('/wp-login.php');
+$I->fillField('Username', 'admin');
+$I->fillField('Password','admin');
+$I->click('Log In');
+$I->see('Dashboard');
+$I->click('Posts');
+```
+
+- **Execute** 'codecept run acceptance'
+
+**Test outcome** will be shown in terminal 
 
 ### Database Dump ###
 A database dump for MySQL should be created in order for the development/source WordPress database to be reloaded after all tests have been done.  This way it can cleanup the database between tests by loading the database dump. This will automatically be done by the WPDb module and it is configured to do so. 
