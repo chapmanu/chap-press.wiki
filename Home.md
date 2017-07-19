@@ -166,7 +166,7 @@ tests/_output  --> Output log & Reports
 ```
 `codecept g:cept acceptance "Name for Test"`
 #generates the test
-#File located at: `/acceptance/` directory
+#File located at: `/tests/acceptance/` directory
 ```
 - **Start with**:
 
