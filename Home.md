@@ -159,7 +159,7 @@ tests/_output  --> Output log & Reports
 
 ### Create A Test
 
-**Task**: Create a user based task with the **Cept** format. **Cept** is a simple format for writing a test. It is written as line-by-line instructions for the task.
+**Task**: Create a user based task with the **Cept** format. **Cept** is a simple format for writing a test. It is written as line-by-line instructions for the task. [Acceptance Doc](http://codeception.com/docs/03-AcceptanceTests) for more specifics
 
 - **Execute**: 
 
