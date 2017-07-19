@@ -159,7 +159,7 @@ tests/_output  --> Output log & Reports
 
 ### Create A Test
 
-Task: Create a user based task with the cept format. Cept is a simple format for writing a test. It is written as line-by-line instructions for the task.
+**Task**: Create a user based task with the **Cept** format. **Cept** is a simple format for writing a test. It is written as line-by-line instructions for the task.
 
 - **Execute**: 
 
@@ -188,10 +188,14 @@ $I->click('Posts');
 ```
 
 - **Execute**: 
-`codecept run acceptance`
-`#Make sure local server is running`
+```
+codecept run acceptance
+#Make sure local server is running
+```
 
-**Test outcome** will be shown in terminal 
+- **Test outcome** will be shown in terminal
+
+<br/>
 
 ### Database Dump ###
 A database dump for MySQL should be created in order for the development/source WordPress database to be reloaded after all tests have been done.  This way it can cleanup the database between tests by loading the database dump. This will automatically be done by the WPDb module and it is configured to do so. 
