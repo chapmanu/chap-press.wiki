@@ -217,6 +217,15 @@ $I->seeElement('nav');
 $I->seeInCurrentUrl('/wp-admin');
 ```
 
+[Codeception Console Commands](http://codeception.com/docs/reference/Commands)  
+
+<br/>
+
+**Test Resources**
+
+[Chappress Wiki - Create A Test](https://github.com/chapmanu/chap-press/wiki#create-a-test) - See a quick example of how to create a test.    
+[Wordpress Methods](https://github.com/lucatume/wp-browser#methods) - WordPress methods to use when creating tests ($I->doSomething syntax).  
+[General Test Methods](http://codeception.com/docs/modules/PhpBrowser) - General methods to use from Codeception.  
 
 <br/>
 
