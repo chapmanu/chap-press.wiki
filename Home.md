@@ -305,7 +305,7 @@ The directory for the dump is: `tests/_data/dump.sql`.
 [Codeception](http://codeception.com/): Codeception collects and shares best practices and solutions for testing PHP web applications.  
 [Codeception for Wordpress](http://codeception.com/for/wordpress): Codeception package for testing WordPress.  
 [Wp-browser](https://github.com/lucatume/wp-browser): Github source for Wp-browser.  
-
+[Ansible](http://docs.ansible.com/ansible/latest/): Ansible documentation.
 ***
 
 ## Troubleshooting
