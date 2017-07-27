@@ -16,6 +16,7 @@ This is a general reference guide for the Chap-press **WordPress project** for t
     - [Installing Wordpress with the command line](#installing-wordpress-with-the-command-line)
     - [PHP Server Script](#php-server-script)
     - [Install Composer](#install-composer)
+    - [Install Virtual Machine](#install-a-virtual-machine)
 2. [Automated Testing](#automated-testing)
     - [Introduction](#introduction)
     - [Requirements](#requirements)
@@ -96,6 +97,58 @@ brew update
 brew install composer
 composer --version
 ```
+### Install A Virtual Machine
+A guide for setting up a virtual machine with a linux/red hat OS. This can assist with local testing in an isolated environment. 
+
+Requirements:
+- [Virtual Box](https://www.virtualbox.org/)
+- [CentOS 7](https://www.centos.org/download/)(Minimal ISO)
+
+Setup:
+- Install Virtual Box
+- Open Virtual Box and click new
+- Name your virtual machine
+  - Choose linux as the type
+  - Red Hat (64-bit) as the version
+- Continue with suggested memory size
+- Continue with suggested hard disk size
+- Continue with default hard disk type (VDI)
+- Continue with default option for storage (dynamically allocated)
+
+The virtual box should now contain a virtual machine that is powered off.
+
+- Click the start option at the toolbar
+- Select CentOS .iso downloaded file from your computer
+- Follow through CentOS install guide 
+  - Setup username and password (username will be used for ssh)
+- Install will complete and click the reboot button
+
+Once the VM reboots, you will be able to login in at the VM terminal.
+
+### Setting Up SSH access on the VM
+The CentOS currently does not have access to the internet.
+
+- Check in terminal: `ip addr`
+
+Change configuration for internet access  
+`cd /etc/sysconfig/network-scripts/`  
+`sudo vi ifcfg-enp0s3`  
+Change to yes `ONBOOT=yes`  
+`reboot`
+
+CentOS minimal comes with an ssh server so the last step needed to be able to ssh in from our local machine is to setup port forwarding on our VM.
+
+- At the bottom panel of icons, select `network settings...`
+- Click `Port Forwarding` button (Advanced settings)  
+This will allow us to ssh into the VM.
+- Enter the following settings:
+  - Host IP: 127.0.0.1
+  - Host Port: 2222 (or any open local port)
+  - Guest IP: this is the `ip addr` typed in the VM (10.0.2.15)
+  - Guest Port: 22 (default ssh port)
+- Click OK and you should now be able to ssh in from the local terminal.
+
+[SOURCE](http://www.jeramysingleton.com/install-centos-7-minimal-in-virtualbox/)
 
 ***
 
