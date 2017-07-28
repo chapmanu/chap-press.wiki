@@ -174,6 +174,8 @@ If an Ansible role is not already defined for this:
 `sudo firewall-cmd --zone=public --add-port=12345/tcp --permanent`  
 `sudo firewall-cmd --zone=public --list-ports`  
 `# $ 12345/tcp`
+`firewall-cmd --reload`
+`# reloads into current environment` 
 
 [FirewallD Commands on CentOS](https://www.linode.com/docs/security/firewalls/introduction-to-firewalld-on-centos)  
 [Installing Centos/VirtualBox](http://www.jeramysingleton.com/install-centos-7-minimal-in-virtualbox/)
