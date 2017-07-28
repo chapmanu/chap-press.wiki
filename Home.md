@@ -106,8 +106,8 @@ A guide for setting up a virtual machine with a linux/red hat OS. This can assis
 [Firewall](#allow-access-through-the-centos-firewalld-app)
 
 **Requirements:**
-- [Virtual Box](https://www.virtualbox.org/)(5.1.26 >=)
-- [CentOS 7](https://www.centos.org/download/)(Minimal ISO)
+- [Virtual Box](https://www.virtualbox.org/) (5.1.26 >=)
+- [CentOS 7](https://www.centos.org/download/) (Minimal ISO)
 
 **Setup:**
 - Install Virtual Box
