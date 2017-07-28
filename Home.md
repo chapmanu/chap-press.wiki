@@ -161,12 +161,12 @@ If a server is installed on the VM, this will allow public access to a specific 
     - Guest IP: 10.0.2.15 (keep as same as VM)
     - Guest Port: 22 (default ssh port)
 
-###Allow access through the CentOS Firewalld app  
+###Allow access through the CentOS Firewalld app### 
 If an Ansible role is not already defined for this:  
 Go to VM terminal  
 `sudo firewall-cmd --zone=public --add-port=12345/tcp --permanent`  
 `sudo firewall-cmd --zone=public --list-ports`  
-`# $ 12345/tcp` // Should see the port you added  
+`# $ 12345/tcp` _// the port you added_
 
 [FirewallD Commands on CentOS](https://www.linode.com/docs/security/firewalls/introduction-to-firewalld-on-centos)  
 [Installing Centos/VirtualBox](http://www.jeramysingleton.com/install-centos-7-minimal-in-virtualbox/)
