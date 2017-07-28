@@ -148,8 +148,8 @@ This will allow us to ssh into the VM.
   - Guest Port: 22 (default ssh port)
 - Click OK and you should now be able to ssh in from the local terminal.
 
-## Enable Local Computer to Access VM Port
-If a server is installed on the VM, this will allow public access to a specific port.
+## Enable web access to VM Port 
+If a server is installed on the VM, this will allow public access to a specific port. 
 
 - On VirtualBox, select machine and click `settings` icon
 - Click `Network` icon
@@ -161,8 +161,9 @@ If a server is installed on the VM, this will allow public access to a specific 
     - Guest IP: 10.0.2.15 (keep as same as VM)
     - Guest Port: 22 (default ssh port)
 
-###Allow access through the CentOS Firewalld app### 
-If an Ansible role is not already defined for this:  
+### Allow access through the CentOS Firewalld app
+The firewall settings on CentOS may not allow access to any ports from outside sources. This will allow a user to visit a site via their VM server.   
+If an Ansible role is not already defined for this:    
 Go to VM terminal  
 `sudo firewall-cmd --zone=public --add-port=12345/tcp --permanent`  
 `sudo firewall-cmd --zone=public --list-ports`  
