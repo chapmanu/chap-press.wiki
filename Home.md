@@ -100,17 +100,16 @@ composer --version
 ### Install A Virtual Machine
 A guide for setting up a virtual machine with a linux/red hat OS. This can assist with local testing in an isolated environment. 
 
-### Quick Link:
-[Setup](#setup)  
+**Quick Link:** 
 [SSH access](#setting-up-ssh-access-on-the-vm)  
-[Web access](#enable-web-access-to-vm-port)
-[Firewall](#allow-access-through-the-centos-#firewalld-app)
+[Web access](#enable-web-access-to-vm-port)  
+[Firewall](#allow-access-through-the-centos-firewalld-app)
 
-### Requirements:
+**Requirements:**
 - [Virtual Box](https://www.virtualbox.org/)(5.1.26 >=)
 - [CentOS 7](https://www.centos.org/download/)(Minimal ISO)
 
-### Setup:
+**Setup:**
 - Install Virtual Box
 - Open Virtual Box and click new
 - Name your virtual machine
@@ -131,7 +130,7 @@ The virtual box should now contain a virtual machine that is powered off.
 
 Once the VM reboots, you will be able to login in at the VM terminal.
 
-### Setting Up SSH access on the VM
+#### Setting Up SSH access on the VM
 The CentOS currently does not have access to the internet.
 
 - Check in terminal: `ip addr`
@@ -154,7 +153,7 @@ This will allow us to ssh into the VM.
   - Guest Port: 22 (default ssh port)
 - Click OK and you should now be able to ssh in from the local terminal.
 
-### Enable web access to VM Port 
+#### Enable web access to VM Port 
 If a server is installed on the VM, this will allow public access to a specific port. 
 
 - On VirtualBox, select machine and click `settings` icon
@@ -167,7 +166,7 @@ If a server is installed on the VM, this will allow public access to a specific 
     - Guest IP: 10.0.2.15 (keep as same as VM)
     - Guest Port: 22 (default ssh port)
 
-### Allow access through the CentOS Firewalld app
+#### Allow access through the CentOS Firewalld app
 The firewall settings on CentOS may not allow access to any ports from outside sources. This will allow a user to visit a site via their VM server.
    
 If an Ansible role is not already defined for this:    
