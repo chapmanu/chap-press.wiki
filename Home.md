@@ -100,7 +100,7 @@ composer --version
 ### Install A Virtual Machine
 A guide for setting up a virtual machine with a linux/red hat OS. This can assist with local testing in an isolated environment. 
 
-**Quick Link:** 
+**Quick Link:**  
 [SSH access](#setting-up-ssh-access-on-the-vm)  
 [Web access](#enable-web-access-to-vm-port)  
 [Firewall](#allow-access-through-the-centos-firewalld-app)
