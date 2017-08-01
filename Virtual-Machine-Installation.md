@@ -57,7 +57,8 @@ This will allow us to ssh into the VM.
   - Host Port: 2222 (or any open local port)
   - Guest IP: this is the `ip addr` typed in the VM (10.0.2.15)
   - Guest Port: 22 (default ssh port)
-- Click OK and you should now be able to ssh in from the local terminal.
+- Click OK and you should now be able to ssh in from the local terminal.  
+`ssh -p 2222 wimops@localhost`
 
 #### Enable web access to VM Port 
 If a server is installed on the VM, this will allow public access to a specific port. 
