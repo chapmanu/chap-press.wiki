@@ -40,11 +40,11 @@ The CentOS currently does not have access to the internet.
 
 - Check in terminal: `ip addr`
 
-Change configuration for internet access  
-`cd /etc/sysconfig/network-scripts/`  
-`sudo vi ifcfg-enp0s3`  
-Change to yes `ONBOOT=yes`  
-`reboot`
+- Change configuration for internet access
+      
+      sudo vi /etc/sysconfig/network-scripts/ifcfg-enp0s3
+      # Change ONBOOT line to yes: ONBOOT=yes
+      reboot 
 
 CentOS minimal comes with an ssh server so the last step needed to be able to ssh in from our local machine is to setup port forwarding on our VM.
 
