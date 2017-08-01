@@ -11,10 +11,9 @@ A guide for setting up a virtual machine with a linux/red hat OS. This can assis
 - [CentOS 7](https://www.centos.org/download/) (Minimal ISO)
 
 ### Setup
-- Install Virtual Box
-  - Using homebrew:
+- Install Virtual Box. Using homebrew:
 
-        brew cask install virtualbox
+      brew cask install virtualbox
 
 - Open Virtual Box and click new
 - Name your virtual machine
@@ -25,15 +24,15 @@ A guide for setting up a virtual machine with a linux/red hat OS. This can assis
 - Continue with default hard disk type (VDI)
 - Continue with default option for storage (dynamically allocated)
 
-The virtual box should now contain a virtual machine that is powered off.
+  > The virtual box should now contain a virtual machine that is powered off.
 
 - Click the start option at the toolbar
 - Select CentOS .iso downloaded file from your computer
 - Follow through CentOS install guide 
-  - Setup username and password (username will be used for ssh)
+  - Setup username `wimops` and password `chapman123` (will be used for ssh)
 - Install will complete and click the reboot button
 
-Once the VM reboots, you will be able to login in at the VM terminal.
+  > Once the VM reboots, you will be able to login in at the VM terminal.
 
 #### Setting Up SSH access on the VM
 The CentOS currently does not have access to the internet.
