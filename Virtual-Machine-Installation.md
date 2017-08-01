@@ -11,6 +11,8 @@ A guide for setting up a virtual machine with a linux/red hat OS. This can assis
 - [CentOS 7](https://www.centos.org/download/) (Minimal ISO)
 
 ### Setup
+#### Create Virtual Machine and Install OS
+
 - Install Virtual Box. Using homebrew:
 
       brew cask install virtualbox
@@ -34,7 +36,7 @@ A guide for setting up a virtual machine with a linux/red hat OS. This can assis
 
   > Once the VM reboots, you will be able to login in at the VM terminal.
 
-#### Setting Up SSH access on the VM
+#### Setup SSH access on the VM
 The CentOS currently does not have access to the internet.
 
 - Check in terminal: `ip addr`
