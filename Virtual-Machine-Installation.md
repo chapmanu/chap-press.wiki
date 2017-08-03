@@ -1,6 +1,12 @@
 ## Virtual Machine Installation
 A guide for setting up a virtual machine with a linux/red hat OS. This can assist with local testing in an isolated environment and is especially useful for testing your Ansible provisioning playbook.
 
+---
+
+#### For a checklist using the command line, see https://wimops.chapman.edu/wiki/VirtualBox
+
+---
+
 ### Quick Links
 [SSH access](#setting-up-ssh-access-on-the-vm)  
 [Web access](#enable-web-access-to-vm-port)  
