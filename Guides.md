@@ -1,9 +1,7 @@
 ### Table of Contents
-
-- [Guides](#guides)
-    - [Installing Wordpress with the command line](#installing-wordpress-with-the-command-line)
-    - [PHP Server Script](#php-server-script)
-    - [Install Composer](#install-composer)
+ - [Installing Wordpress with the command line](#installing-wordpress-with-the-command-line)
+ - [PHP Server Script](#php-server-script)
+ - [Install Composer](#install-composer)
 
 ### Installing Wordpress with the command line
   This assumes you have homebrew & wp-cli installed, & navigated to desired directory.
