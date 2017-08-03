@@ -1,5 +1,3 @@
-## Automated Testing
-
 ### Table of Contents  
 - [Introduction](#introduction)  
 - [Requirements](#requirements)  
