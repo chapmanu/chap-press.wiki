@@ -1,5 +1,5 @@
-![Chapman University Icon](https://www.chapman.edu/_assets/chapman_logo_horizontal_color-
-7b64adef35095b829869a9025fe7437a102dde26a3a4f43df270377307db2405.svg)
+
+![Chapman University Icon](https://www.chapman.edu/_assets/chapman_logo_horizontal_color-7b64adef35095b829869a9025fe7437a102dde26a3a4f43df270377307db2405.svg)
 
 # Chap-Press Wiki
 
