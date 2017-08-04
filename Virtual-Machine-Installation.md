@@ -10,7 +10,8 @@ A guide for setting up a virtual machine with a linux/red hat OS. This can assis
 ### Quick Links
 [SSH access](#setting-up-ssh-access-on-the-vm)  
 [Web access](#enable-web-access-to-vm-port)  
-[Firewall](#allow-access-through-the-centos-firewalld-app)
+[Firewall](#allow-access-through-the-centos-firewalld-app)  
+[Snapshot](#setup-a-snapshot)
 
 ### Requirements
 - [Virtual Box](https://www.virtualbox.org/) (5.1.26 >=)
@@ -95,5 +96,25 @@ If an Ansible role is not already defined for this:
 
 [FirewallD Commands on CentOS](https://www.linode.com/docs/security/firewalls/introduction-to-firewalld-on-centos)  
 [Installing Centos/VirtualBox](http://www.jeramysingleton.com/install-centos-7-minimal-in-virtualbox/)
+
+#### Setup a Snapshot
+This can be used to save the state of your virtual machine before any major modifications. In this case, the snapshot is taken right after the previous configurations were setup. That way if any issues arise or harmful installations executed, the VM can be restored to exactly how it was before.
+
+- Click `Snapshots` button (right side)
+- Click Camera Icon for Snapshot ( or Ctrl-Shift-S)
+- Choose an intuitive name and description (e.g. Clean Install Centos & Config)
+> The virtual machine snapshot is created.
+
+**Revert Snapshot**
+
+This will allow you to go back in time to the clean state just after the OS was installed.  
+
+- Shut down current VM
+- Select the VM and click `Snapshots` button
+- Click icon for restore (or right-click snapshot) and follow through with restore
+> The VM will revert itself back to the original snapshot.
+
+[Article Source](https://www.howtogeek.com/150258/how-to-save-time-by-using-snapshots-in-virtualbox/)
+
 
 ***
