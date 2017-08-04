@@ -1,5 +1,5 @@
 # Chap-Press Wiki
-![Chapman University Icon](https://lh6.googleusercontent.com/-xjKILZ1T-SU/AAAAAAAAAAI/AAAAAAAAABM/LIV9e83wI40/s0-c-k-no-ns/photo.jpg)
+![Chapman University Icon](https://www.chapman.edu/_assets/chapman_logo_horizontal_color-7b64adef35095b829869a9025fe7437a102dde26a3a4f43df270377307db2405.svg)
 
 ***
 
