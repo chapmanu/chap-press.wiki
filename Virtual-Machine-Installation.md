@@ -90,7 +90,7 @@ If an Ansible role is not already defined for this:
 `sudo firewall-cmd --zone=public --add-port=5555/tcp --permanent`  
 `sudo firewall-cmd --zone=public --list-ports`  
 `# $ 5555/tcp`  
-`firewall-cmd --reload`  
+`sudo firewall-cmd --reload`  
 `# reloads into current environment`
 
 [FirewallD Commands on CentOS](https://www.linode.com/docs/security/firewalls/introduction-to-firewalld-on-centos)  
