@@ -80,7 +80,7 @@ If a server is installed on the VM, this will allow public access to a specific 
     - Host IP: 127.0.0.1
     - Host Port: 5555 (or any open local port)
     - Guest IP: 10.0.2.15 (keep as same as VM)
-    - Guest Port: 22 (default ssh port)
+    - Guest Port: 80 (or server port)
 
 #### Allow access through the CentOS Firewalld app
 The firewall settings on CentOS may not allow access to any ports from outside sources. This will allow a user to visit a site via their VM server.
