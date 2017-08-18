@@ -7,14 +7,14 @@ Deploy to server
 cap staging deploy
 ```
 ### Virtual Machine ###
-The `chap-press` repo can be used with Ansible & Capistrano to test locally on a virtual machine. See [Virtual Machine Guide](https://github.com/chapmanu/chap-press/wiki/Virtual-Machine-Installation) if virtual box is not setup.
+The `chap-press` repo can be used with Ansible & Capistrano to test locally on a virtual machine. See [Virtual Machine Guide](https://github.com/chapmanu/chap-press/wiki/Virtual-Machine-Installation) if virtual box is not setup. The port forwarding address used in this guide is `http://localhost:5555`. 
 
 Be sure to edit these settings to:
 - Go to `/chap-press/config/deploy/staging.rb`
   - `set :stage_domain, "http://localhost:5555"`
   - `server "127.0.0.1", port: "2222", user: "wimops", roles: %w(web app db)`
 - Go to `/chap-press/config/deploy.rb`
-  - At the task `:core_install`, change the `wp core install` url to: `http://localhost:5555` (or local VM port forwarding address)
+  - At the task `:core_install`, change the `wp core install` url to: `http://localhost:5555` 
 
 _WordPress will deny access if this url is set wrong._
 
@@ -35,4 +35,5 @@ _WordPress will deny access if this url is set wrong._
 [Stackoverflow - WordPress permissions](https://stackoverflow.com/questions/18352682/correct-file-permissions-for-wordpress)  
 [Linux Permissions](https://www.digitalocean.com/community/tutorials/an-introduction-to-linux-permissions)
 
- 
+**Notes
+Any open port can on your computer can be used. The `localhost:5555` url is the web address used to access WordPress. Port 5555 is actually being forwarded to the virtual machine server running on port 80.  
