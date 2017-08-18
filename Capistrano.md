@@ -7,5 +7,8 @@ cap staging deploy
 
 **Resources**  
 [WP-deploy](https://github.com/Mixd/wp-deploy)  
-[Chapman Blogs](https://github.com/chapmanu/blogs/tree/development) (private repo)
+[Chapman Blogs](https://github.com/chapmanu/blogs/tree/development) (private repo)  
+[SMC Guide - Server permissions](https://kb-smc.chapman.edu/?p=2086)  
+[Stackoverflow - WordPress permissions](https://stackoverflow.com/questions/18352682/correct-file-permissions-for-wordpress)
+
  
