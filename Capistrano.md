@@ -36,4 +36,4 @@ _WordPress will deny access if this url is set wrong._
 [Linux Permissions](https://www.digitalocean.com/community/tutorials/an-introduction-to-linux-permissions)
 
 **Notes**  
-Any open port can on your computer can be used. The `localhost:5555` url is the web address used to access WordPress. Port 5555 is actually being forwarded to the virtual machine server running on port 80.  
+Any open port on your computer can be used. The `localhost:5555` url is the web address used to access WordPress. Port 5555 is actually being forwarded to the virtual machine server running on port 80.  
