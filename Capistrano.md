@@ -1,10 +1,33 @@
+### Intro
 The ChapPress project uses Capistrano to deploy Wordpress. It is linked to the `chap-press` repo and downloads this repo to staging server `https://chappress-staging.chapman.edu/`.
 
 Deploy to server
+
 ```
 cap staging deploy
 ```
+### Virtual Machine ###
+The `chap-press` repo can be used with Ansible & Capistrano to test locally on a virtual machine.
 
+Be sure to edit these settings to:
+- Go to `/chap-press/config/deploy/staging.rb`
+  - `set :stage_domain, "http://localhost:5555"`
+  - `server "127.0.0.1", port: "2222", user: "wimops", roles: %w(web app db)`
+- Go to `/chap-press/config/deploy.rb`
+  - At the task `:core_install`, change the `wp core install` url to: `http://localhost:5555` (or local VM port forwarding address)
+
+_WordPress will deny access if this url is set wrong._
+
+**Ansible**
+
+- Go to `/chap-press/devops/ansible` 
+- Open `hosts` file and change staging host to `http://localhost:2222`
+- Go to `/chap-press/devops/ansible/roles/nginx/templates/default.conf`
+  - Change `server_name` key to `localhost`
+
+
+ 
+ 
 **Resources**  
 [WP-deploy](https://github.com/Mixd/wp-deploy)  
 [Chapman Blogs](https://github.com/chapmanu/blogs/tree/development) (private repo)  
