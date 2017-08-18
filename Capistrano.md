@@ -6,6 +6,9 @@ Deploy to server
 ```
 cap staging deploy
 ```
+
+***
+
 ### Virtual Machine ###
 The `chap-press` repo can be used with Ansible & Capistrano to test locally on a virtual machine. See [Virtual Machine Guide](https://github.com/chapmanu/chap-press/wiki/Virtual-Machine-Installation) if virtual box is not setup. The port forwarding address used in this guide is `http://localhost:5555`. 
 
@@ -25,8 +28,9 @@ _WordPress will deny access if this url is set wrong._
 - Go to `/chap-press/devops/ansible/roles/nginx/templates/default.conf`
   - Change `server_name` key to `localhost`
 
+**After these changes**, the Ansible & Capistrano scripts can be run on virtual box running Centos7.
 
- 
+***
  
 **Resources**  
 [WP-deploy](https://github.com/Mixd/wp-deploy)  
