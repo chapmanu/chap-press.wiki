@@ -4,3 +4,8 @@ Deploy to server
 ```
 cap staging deploy
 ```
+
+**Resources**  
+[WP-deploy](https://github.com/Mixd/wp-deploy)  
+[Chapman Blogs](https://github.com/chapmanu/blogs/tree/development) (private repo)
+ 
