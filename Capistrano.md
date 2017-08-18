@@ -28,7 +28,7 @@ _WordPress will deny access if this url is set wrong._
 - Go to `/chap-press/devops/ansible/roles/nginx/templates/default.conf`
   - Change `server_name` key to `localhost`
 
-**After these changes**, the Ansible & Capistrano scripts can be run on virtual box running Centos7.
+**After these changes**, the Ansible & Capistrano scripts can be run on Virtual Box running Centos7.
 
 ***
  
