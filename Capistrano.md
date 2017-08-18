@@ -7,7 +7,7 @@ Deploy to server
 cap staging deploy
 ```
 ### Virtual Machine ###
-The `chap-press` repo can be used with Ansible & Capistrano to test locally on a virtual machine.
+The `chap-press` repo can be used with Ansible & Capistrano to test locally on a virtual machine. See [Virtual Machine Guide](https://github.com/chapmanu/chap-press/wiki/Virtual-Machine-Installation) if virtual box is not setup.
 
 Be sure to edit these settings to:
 - Go to `/chap-press/config/deploy/staging.rb`
