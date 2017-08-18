@@ -41,3 +41,22 @@ This is a general reference guide for the Chap-press **WordPress project** for t
 
 ## Troubleshooting
 
+### Linux Redhat/Centos
+
+**SElinux**
+
+If issues come up with port access or other restricted access:
+
+    vi /etc/sysconfig/selinux
+    # Change SELINUX line to disabled: SELINUX=disabled
+
+**FirewallD**
+
+This firewall package may or may not be enabled. It can possibly restrict access to http, https or ports on the server.
+
+To turn off and disable:
+
+    systemctl status firewalld
+    systemctl stop firewalld
+    systemctl disable firewalld
+
