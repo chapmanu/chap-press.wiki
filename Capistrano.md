@@ -1,11 +1,15 @@
 ### Intro
 The ChapPress project uses Capistrano to deploy Wordpress. It is linked to the `chap-press` repo and downloads the  repo to staging server `https://chappress-staging.chapman.edu/`.
 
-Deploy to server
+**Install Gems**
 
-```
-cap staging deploy
-```
+    bundle install
+    bundle update
+
+**Deploy to server**
+
+    cap staging deploy
+
 
 ***
 
