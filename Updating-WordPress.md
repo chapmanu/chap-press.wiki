@@ -1,7 +1,13 @@
 ## Overview
 A guide to follow when a new WordPress update is available. 
 
-All the old WordPress files will be replaced with the new ones in the wp-includes and wp-admin directories and sub-directories, and in the root directory (such as index.php, wp-login.php and so on). However, the original wp-config.php will be safe. Take a look at the wp-config-sample.php file, to see if any new settings have been introduced that you might want to add to your own wp-config.php.
+All the old WordPress files will be replaced with the new ones:
+  - `wp-includes` & `wp-admin` directories and sub-directories
+  - root directory (`index.php`, `wp-login.php`, etc) 
+
+The original `wp-config.php` will be safe. 
+
+Take a look at the `wp-config-sample.php` file, to see if any new settings have been introduced that you might want to add to your own `wp-config.php`.
 
 [Updating Wordpress](https://codex.wordpress.org/Updating_WordPress)
 
