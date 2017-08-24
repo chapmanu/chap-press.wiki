@@ -22,9 +22,7 @@ This example assumes you are updating to version 1.0.0:
 
     cd /chap-press/public
     wp cli update
-    wp db export --add-drop-table
-    # Or with a dated database:
-    wp db export "ChappressDB-$(date +%Y-%m-%d_%H.%M.%S).sql" --add-drop-table
+    wp db export /tmp/wp-$(date +"%Y%m%d_%H%M%S").sql
 
 ### 3. Upgrade WordPress Core
 
