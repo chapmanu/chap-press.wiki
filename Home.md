@@ -67,7 +67,7 @@ The wp-cli command `wp db export` receives this error:
 
 To enable this command:
 
-- Go to `/devops/ansible/php70/vars`
+- Go to `/devops/ansible/php70/vars/main.yml`
 - Find `php_disable_functions` key
 - Remove `proc_open` from list of values
 
