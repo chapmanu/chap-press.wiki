@@ -60,3 +60,19 @@ To turn off and disable:
     systemctl stop firewalld
     systemctl disable firewalld
 
+### WP-CLI
+The wp-cli command `wp db export` receives this error:
+
+    Error: Cannot do 'run_mysql_command': The PHP functions `proc_open()` and/or `proc_close()` are disabled. Please check your PHP ini directive `disable_functions` or suhosin settings.
+
+To enable this command:
+
+- Go to `/devops/ansible/php70/vars`
+- Find `php_disable_functions` key
+- Remove `proc_open` from list of values
+
+Should be displayed as: `php_disable_functions: "exec,passthru,shell_exec,system,popen"`
+
+- Run: `systemctl restart nginx`
+
+The command `wp db export` should now work.
