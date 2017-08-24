@@ -9,7 +9,7 @@ The original `wp-config.php` will be safe.
 
 Take a look at the `wp-config-sample.php` file, to see if any new settings have been introduced that you might want to add to your own `wp-config.php`.
 
-[WordPress Backups](https://codex.wordpress.org/WordPress_Backups)
+[WordPress Backups](https://codex.wordpress.org/WordPress_Backups)  
 [Updating Wordpress](https://codex.wordpress.org/Updating_WordPress)
 
 ## Update Checklist
