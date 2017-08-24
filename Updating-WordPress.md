@@ -52,6 +52,11 @@ Always deploy to staging before production and test in browser. If you are relea
 
 After deploying, update the core db on staging if required (Step #5)
 
+At this point the update should be **finished**.  
+**Verify** the update at the staging server: `https://chappress-staging.chapman.edu/wp-admin/`
+
+***
+
 ## Further Information
 
 Before you get started, it's a good idea to back up your website. This means if there are any issues you can restore your website.
@@ -90,7 +95,7 @@ The original `wp-config.php` will be safe.
 
 Take a look at the `wp-config-sample.php` file, to see if any new settings have been introduced that you might want to add to your own `wp-config.php`.
 
-**More Info**
+**Resources**
 
 [WordPress Backups](https://codex.wordpress.org/WordPress_Backups)  
 [Updating Wordpress](https://codex.wordpress.org/Updating_WordPress)
