@@ -28,7 +28,7 @@ _WordPress will deny access if this url is set wrong._
 **Ansible**
 
 - Go to `/chap-press/devops/ansible` 
-- Open `hosts` file and change staging host to `http://localhost:2222`
+- Open `hosts` file and change staging host to `localhost:2222`
 - Go to `/chap-press/devops/ansible/roles/nginx/templates/default.conf`
   - Change `server_name` key to `localhost`
 
