@@ -1,16 +1,6 @@
 ## Overview
 A guide to follow when a new WordPress update is available. 
 
-All the old WordPress files will be replaced with the new ones:
-  - `wp-includes` & `wp-admin` directories and sub-directories
-  - root directory (`index.php`, `wp-login.php`, etc) 
-
-The original `wp-config.php` will be safe. 
-
-Take a look at the `wp-config-sample.php` file, to see if any new settings have been introduced that you might want to add to your own `wp-config.php`.
-
-[WordPress Backups](https://codex.wordpress.org/WordPress_Backups)  
-[Updating Wordpress](https://codex.wordpress.org/Updating_WordPress)
 
 ## Update Checklist
 
@@ -62,3 +52,29 @@ Always deploy to staging before production and test in browser. If you are relea
     cap staging deploy
 
 After deploying, update the core db on staging if required (Step #5)
+
+#### Further Information
+
+The upgrade process will affect all files and folders included in the main WordPress installation. This includes all the core files used to run WordPress. If you have made any modifications to those files, your changes will be lost.
+
+There are two parts to backing up your WordPress site: Database and Files.
+
+All the old WordPress files will be replaced with the new ones:
+  - `wp-includes` & `wp-admin` directories and sub-directories
+  - root directory (`index.php`, `wp-login.php`, etc) 
+
+The original `wp-config.php` will be safe. 
+
+Take a look at the `wp-config-sample.php` file, to see if any new settings have been introduced that you might want to add to your own `wp-config.php`.
+
+Your WordPress site consists of the following:
+
+1. WordPress Core Installation
+1. WordPress Plugins
+1. WordPress Themes
+1. Images and Files
+1. JavaScript and PHP scripts, and other code files
+1. Additional Files and Static Web Pages
+
+[WordPress Backups](https://codex.wordpress.org/WordPress_Backups)  
+[Updating Wordpress](https://codex.wordpress.org/Updating_WordPress)
