@@ -36,7 +36,7 @@ At this point, if everything works, commit the changes and push to Github:
 
 ### 4. Update WordPress core DB (If needed)
 
-    wp core update-db--dry-run
+    wp core update-db --dry-run
     wp core update-db
 
 ### 5. Pull Request and Deploy
