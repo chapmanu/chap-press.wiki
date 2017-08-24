@@ -78,3 +78,4 @@ Should be displayed as:
 - Run: `systemctl restart nginx`
 
 The command `wp db export` should now work.
+***
