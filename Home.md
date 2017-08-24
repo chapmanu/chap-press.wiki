@@ -7,7 +7,7 @@
 
 ## About
 #### Welcome to the Chap-press wiki!
-This is a general reference guide for the Chap-press **WordPress project** for the WIM department at Chapman University.
+This is a resource and reference guide for the [Chap-Press](https://github.com/chapmanu/chap-press) WordPress project.
 
 ***
 
