@@ -1,5 +1,5 @@
 ## Overview
-A guide to follow when a new WordPress update is available. These manual instructions for upgrading WordPress are based on the chap-press developer setup. See the [chap-press](https://github.com/chapmanu/chap-press) `README` for more info.
+A guide to follow when a new WordPress update is available. These manual instructions for upgrading WordPress are based on the chap-press developer setup. See the [Chap-Press README](https://github.com/chapmanu/chap-press)  for more info.
 
 ## Update Checklist
 
@@ -22,11 +22,9 @@ This example assumes you are updating to version 1.0.0:
 
 ### 3. Upgrade WordPress Core
 
-Just in case something happens in the upgrade process:
+**Duplicate** the `public` directory to your computer. Just in case something happens in the upgrade process WordPress can be restored.
 
-**Copy** the `public` directory to your computer. WordPress can be restored if there are any issues.
-
-**Then**:
+**Then:**
 
     wp core check-update
     wp core update
