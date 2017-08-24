@@ -14,17 +14,15 @@ This example assumes you are updating to version 1.0.0:
     git checkout -b wp-update-1.0.0
     git push origin wp-update-1.0.0
 
-### 2. Update WP-CLI and Backup DB
+### 2. Update WP-CLI and Backup
 
     cd /chap-press/public
     wp cli update
     wp db export /tmp/wp-$(date +"%Y%m%d_%H%M%S").sql
 
+   **Duplicate** the `public` directory to your computer. Just in case something happens in the upgrade process WordPress can be restored.
+
 ### 3. Upgrade WordPress Core
-
-**Duplicate** the `public` directory to your computer. Just in case something happens in the upgrade process WordPress can be restored.
-
-**Then:**
 
     wp core check-update
     wp core update
@@ -67,11 +65,11 @@ There are two parts to backing up your WordPress site: **Database** and **Files*
 
 Before you get started, it's a good idea to back up your WordPress directory. This means if there are any issues you can restore your website. 
 
-#### WordPress Files Backup 
+- #### WordPress Files Backup 
 
 Using FTP Clients or UNIX Shell Skills you can copy the files to a folder on your computer. Once there, you can zip or compress them into a zip file to save space, allowing you to keep several versions.
 
-#### DB Backup
+- #### DB Backup
 
 The **database** can be backed up using the [WP-CLI](https://developer.wordpress.org/cli/commands/db/export/) export command
 
