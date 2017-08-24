@@ -1,6 +1,5 @@
 ## Overview
-A guide to follow when a new WordPress update is available. 
-
+A guide to follow when a new WordPress update is available. These manual instructions for upgrading WordPress are based on the chap-press developer setup. See the [chap-press](https://github.com/chapmanu/chap-press) `README` for more info.
 
 ## Update Checklist
 
