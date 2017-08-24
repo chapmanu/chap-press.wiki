@@ -24,9 +24,9 @@ This example assumes you are updating to version 1.0.0:
 
 Just in case something happens in the upgrade process:
 
-**Copy** `public` directory to your computer. WordPress can be restored if there are any issues.
+**Copy** the `public` directory to your computer. WordPress can be restored if there are any issues.
 
-Then:
+**Then**:
 
     wp core check-update
     wp core update
