@@ -22,6 +22,12 @@ This example assumes you are updating to version 1.0.0:
 
 ### 3. Upgrade WordPress Core
 
+Just in case something happens in the upgrade process:
+
+**Copy** `public` directory to your computer. WordPress can be restored if there are any issues.
+
+Then:
+
     wp core check-update
     wp core update
 
@@ -59,9 +65,9 @@ At this point the update should be **finished**.
 
 ## Further Information
 
-Before you get started, it's a good idea to back up your website. This means if there are any issues you can restore your website.
+There are two parts to backing up your WordPress site: **Database** and **Files**.
 
-There are two parts to backing up your WordPress site: **Database** and **Files**. 
+Before you get started, it's a good idea to back up your WordPress directory. This means if there are any issues you can restore your website. 
 
 #### WordPress Files Backup 
 
@@ -83,7 +89,6 @@ Your WordPress site consists of the following **files**:
 1. Images and Files
 1. JavaScript and PHP scripts, and other code files
 1. Additional Files and Static Web Pages
-
 
 The upgrade process will affect all files and folders included in the main WordPress installation. This includes all the core files used to run WordPress. If you have made any modifications to those files, your changes will be lost.
 
