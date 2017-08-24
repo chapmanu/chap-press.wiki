@@ -71,7 +71,9 @@ To enable this command:
 - Find `php_disable_functions` key
 - Remove `proc_open` from list of values
 
-Should be displayed as: `php_disable_functions: "exec,passthru,shell_exec,system,popen"`
+Should be displayed as:
+
+`php_disable_functions: "exec,passthru,shell_exec,system,popen"`
 
 - Run: `systemctl restart nginx`
 
