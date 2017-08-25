@@ -96,6 +96,8 @@ The original `wp-config.php` will be safe.
 
 Take a look at the `wp-config-sample.php` file, to see if any new settings have been introduced that you might want to add to your own `wp-config.php`.
 
+[Back to Top](#chap-press-wiki) 
+
 **Resources**
 
 [WordPress Backups](https://codex.wordpress.org/WordPress_Backups)  
