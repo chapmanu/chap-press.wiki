@@ -6,9 +6,18 @@ Chapman users can log in with their **Chapman Network ID** on the staging server
 
 The plugin is not modified and contains the original source code. It is located at the symlink source: `/content/plugins/next-active-directory-integration`.
 
- 
+### Configuration
+
 **Plugin Requirements**
 - Next ADI Version: 2.0.14
 - PHP >= 5.6
 - LDAP support
 - OpenSSL Support for TLS (recommended)
+
+**Features**
+
+- **Automatic user Creation**: users will be created in your WordPress instance after they have successful authenticated.
+
+- **Automatic user synchronization**: After a successful login a users WordPress profile will be automatically synchronized with his Active Directory account.
+
+- **Automatically update user description**: Automatically updates the description of users after login and for newly created users
