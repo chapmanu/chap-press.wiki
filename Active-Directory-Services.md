@@ -6,6 +6,9 @@ Chapman users can log in with their **Chapman Network ID** on the staging server
 
 The plugin is not modified and contains the original source code. It is located at the symlink source: `/content/plugins/next-active-directory-integration`.
 
+**Logging:** /wp-content/plugins/next-active-directory-integration/logs/debug.log
+
+
 ### Configuration
 
 **Plugin Requirements**
@@ -15,10 +18,10 @@ The plugin is not modified and contains the original source code. It is located 
 - OpenSSL Support for TLS (recommended)
 
 **Features**
-
 - **Automatic user Creation**: users will be created in your WordPress instance after they have successful authenticated.
 - **Automatic user synchronization**: After a successful login a users WordPress profile will be automatically synchronized with his Active Directory account.
 - **Automatically update user description**: Automatically updates the description of users after login and for newly created users
 - **Set local password on first successful login**: The first time a user successfully logs in his local password will be equated with the password he used to authenticate against the Active Directory.
 - **Password reset**: Users can change and reset their local WordPress password.
-
+- **Sync to AD**: Synchronize WordPress profiles back to Active Directory.
+- **Enable sync to WordPress**: Allows NADI to sync users from the Active Directory to the WordPress database.
