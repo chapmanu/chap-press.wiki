@@ -4,9 +4,9 @@
 
 Chapman users can log in with their **Chapman Network ID** on the staging server `https://chappress-staging.chapman.edu/`.
 
-The plugin is not modified and contains the original source code. It is located at the symlink source: `/content/plugins/next-active-directory-integration`.
+The plugin is not modified and contains the original source code. It is located at the symlink source: `/content/plugins/next-active-directory-integration`. **Updates can be run** as per usual standards.
 
-**Logging:** /wp-content/plugins/next-active-directory-integration/logs/debug.log
+**Log Path:** /wp-content/plugins/next-active-directory-integration/logs/debug.log
 
 
 ### Configuration
@@ -17,7 +17,7 @@ The plugin is not modified and contains the original source code. It is located 
 - LDAP support
 - OpenSSL Support for TLS (recommended)
 
-These requirements should already be default in the staging server.
+These **requirements** should already be default in the staging server.
 
 **Features**
 - **Automatic user Creation**: users will be created in your WordPress instance after they have successful authenticated.
