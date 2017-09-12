@@ -17,6 +17,8 @@ The plugin is not modified and contains the original source code. It is located 
 - LDAP support
 - OpenSSL Support for TLS (recommended)
 
+These requirements should already be default in the staging server.
+
 **Features**
 - **Automatic user Creation**: users will be created in your WordPress instance after they have successful authenticated.
 - **Automatic user synchronization**: After a successful login a users WordPress profile will be automatically synchronized with his Active Directory account.
