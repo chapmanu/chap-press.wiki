@@ -18,7 +18,8 @@ For editing compontents, navigate to the `sass` folder and edit or add to the li
       |-- functions.php
       |-- main.scss
       |-- style.css
-      
+    --twentyseventeen
+      |-- (all files for this default theme)  
 ```
     
 
