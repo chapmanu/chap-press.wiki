@@ -10,16 +10,17 @@ For editing compontents, navigate to the `sass` folder and edit or add to the li
 
 **File structure**
 ```
-|--content
-    --ChapPress
+|-- content
+    -- ChapPress
       |-- images
       |-- sass
           |-- (sass partial files)
       |-- functions.php
       |-- main.scss
       |-- style.css
-    --twentyseventeen
-      |-- (all files for this default theme)  
+    -- twentyseventeen
+      |-- (all files for this default theme)
+    -- index.php   
 ```
     
 
