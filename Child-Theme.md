@@ -23,7 +23,9 @@ For editing compontents, navigate to the `sass` folder and edit or add to the li
     -- index.php   
 ```
 
-**SMC Theme** - The sass variables for Chapman University's [Web Style Guide](https://chapmanu.github.io/smc-style-guide/) are located at `/sass/_smc_styles.scss`. This file is imported first in the main.scss and can be used throughout the rest of the partial files.
+**SMC Theme** 
+
+The sass variables for Chapman University's [Web Style Guide](https://chapmanu.github.io/smc-style-guide/) are located at `/sass/_smc_styles.scss`. This file is imported first in the main.scss and can be used throughout the rest of the partial files.
 
 
  
