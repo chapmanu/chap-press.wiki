@@ -1,8 +1,8 @@
-A child theme, ChapPress, has been created and activated based on the [WordPress Codex](https://codex.wordpress.org/Child_Themes) standards. This child theme is branched of off the default `twenty-seventeen` theme. Updates with the core WordPress files and the parent theme can proceed as normal. The child theme  uses Sass with a custom stylesheet and partial files for modular organization. A `functions.php` is also present to enqueue the necessary stylesheets and incorporating other styling edits.
+A child theme, Chap-Press, has been created and activated based on the [WordPress Codex](https://codex.wordpress.org/Child_Themes) standards. This child theme is branched of off the default `twenty-seventeen` theme. Updates with the core WordPress files and the parent theme can proceed as normal. The child theme  uses Sass with a custom stylesheet and partial files for modular organization. A `functions.php` is also present to enqueue the necessary stylesheets and incorporating other styling edits.
 
 **Running Sass**
 
-- Navigate to: `/content/themes/ChapPress`
+- Navigate to: `/content/themes/chappress`
 - On the command line, run: `sass main.scss style.css`
 - A newly created `style.css` will be output to the same directory. This is the main file the child theme uses for css.
 
@@ -11,7 +11,7 @@ For editing compontents, navigate to the `sass` folder and edit or add to the li
 **File structure**
 ```
 |-- content
-    -- ChapPress
+    -- chappress
       |-- images
       |-- sass
           |-- (sass partial files)
