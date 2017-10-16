@@ -200,9 +200,7 @@ A database dump for MySQL should be created in order for the development/source 
 The directory for the dump is: `tests/_data/dump.sql`.
 
 ### Resources ###
-
-**Test Resources**
-  
+ 
 [Wordpress Methods](https://github.com/lucatume/wp-browser#methods) - WordPress methods to use when creating tests ($I->doSomething syntax).  
 [General Test Methods](http://codeception.com/docs/modules/PhpBrowser) - General methods to use from Codeception.  
 [Codeception Console Commands](http://codeception.com/docs/reference/Commands) - An in depth look at the different Codeception commands.
