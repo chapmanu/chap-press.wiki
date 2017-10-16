@@ -3,7 +3,8 @@
 - [Requirements](#requirements)  
 - [Directories](#directories)  
 - [Testing Suites](#testing-suites)  
-- [Create A Test](#create-a-test)  
+- [Create A Test](#create-a-test)
+- [Commands](#commands)  
 - [Database Dump](#database-dump)
 
 ### Introduction ###
@@ -173,6 +174,24 @@ class UserTest extends \Codeception\TestCase\WPTestCase
      }
  }
 ```
+
+### Commands ###
+
+### Codeception Commands
+
+| Command | Description |
+| --- | --- |
+| `codecept run acceptance` | Run all the acceptance tests |
+| `codecept run unit` | Run all the unit tests |
+| `codecept run functional` | Run all the functional tests |
+| `codecept run --steps` | Print a step-by-step execution |
+| `codecept run --debug` | Print steps and debug information |
+| `codecept run --html` | Prints a stylized html report |
+| `codecept g:cept suite "Custom Name"` | Generates Cept (scenario-driven test) file |
+| `codecept g:cest suite "Custom Name"` | Generates Cest (scenario-driven object-oriented test) file |
+| `codecept g:test suite "Custom Name"` | Generates Unit test |
+| `codecept run dry-run functional` | Do a dry run of a specific suite |
+| `codecept run --h` | General help |
 
 ### Database Dump ###
 A database dump for MySQL should be created in order for the development/source WordPress database to be reloaded after all tests have been done.  This way it can cleanup the database between tests by loading the database dump. This will automatically be done by the WPDb module and it is configured to do so. 
