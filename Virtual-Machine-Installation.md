@@ -57,8 +57,8 @@ The CentOS currently does not have access to the internet.
 CentOS minimal comes with an ssh server so the last step needed to be able to ssh in from our local machine is to setup port forwarding on our VM.
 
 - Select `Settings` button & `Network` tab
-- Click `Advanced` down arrow & click `Port Forwarding` button 
-This will allow us to ssh into the VM.
+- Click `Advanced` down arrow & click `Port Forwarding` button  
+This will allow us to ssh into the VM.  
 - Enter the following settings:
   - Host IP: 127.0.0.1
   - Host Port: 2222 (or any open local port)
