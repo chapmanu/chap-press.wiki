@@ -46,7 +46,7 @@ This is a resource and reference guide for the [Chap-Press](https://github.com/c
 
 If issues come up with port access or other restricted access:
 
-    vi /etc/sysconfig/selinux
+    sudo vi /etc/sysconfig/selinux
     # Change SELINUX line to disabled: SELINUX=disabled
 
 **FirewallD**
