@@ -54,7 +54,7 @@ The CentOS currently does not have access to the internet.
       # Change ONBOOT line to yes: ONBOOT=yes
       reboot 
 
-CentOS minimal comes with an ssh server so the last step needed to be able to ssh in from our local machine is to setup port forwarding on our VM.
+CentOS minimal comes with an ssh server so the last step needed to be able to ssh in from our local machine is to setup port forwarding on our VM. _Note: If VM has been installed previously, remove_ `localhost:2222` _key from_ `~/.ssh/known_hosts`
 
 - Select `Settings` button & `Network` tab
 - Click `Advanced` down arrow & click `Port Forwarding` button  
