@@ -88,11 +88,13 @@ The firewall settings on CentOS may not allow access to any ports from outside s
 If an Ansible role is not already defined for this:    
 **Go to VM terminal:**  
  Our port forwarding address example is 5555.  
-`sudo firewall-cmd --zone=public --add-port=5555/tcp --permanent`
-`sudo firewall-cmd --zone=public --add-port=80/tcp --permanent`  
-`sudo firewall-cmd --reload`  
-`sudo firewall-cmd --zone=public --list-ports`  
-`# $ 5555/tcp`
+```
+sudo firewall-cmd --zone=public --add-port=5555/tcp --permanent
+sudo firewall-cmd --zone=public --add-port=80/tcp --permanent  
+sudo firewall-cmd --reload
+sudo firewall-cmd --zone=public --list-ports
+# $ 5555/tcp
+```
 
 [FirewallD Commands on CentOS](https://www.linode.com/docs/security/firewalls/introduction-to-firewalld-on-centos)  
 [Installing Centos/VirtualBox](http://www.jeramysingleton.com/install-centos-7-minimal-in-virtualbox/)
