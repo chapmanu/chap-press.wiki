@@ -30,5 +30,4 @@ To deploy to a local VM:
 [Stackoverflow - WordPress permissions](https://stackoverflow.com/questions/18352682/correct-file-permissions-for-wordpress)  
 [Linux Permissions](https://www.digitalocean.com/community/tutorials/an-introduction-to-linux-permissions)
 
-**Notes**  
-Any open port on your computer can be used. The `localhost:5555` url is the web address used to access WordPress. Port 5555 is actually being forwarded to the virtual machine server running on port 80.  
+ 
