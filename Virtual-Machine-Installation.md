@@ -1,5 +1,5 @@
 ## Virtual Machine Installation
-A guide for setting up a virtual machine with a linux/red hat OS. This can assist with local testing in an isolated environment and is especially useful for testing your Ansible provisioning playbook.
+A guide for setting up a virtual machine with a linux/red hat OS. This can assist with local testing in an isolated environment and is especially useful for testing your Ansible provisioning playbook. The `chap-press` repo can be used with Ansible & Capistrano to test locally on a virtual machine.
 
 ---
 
