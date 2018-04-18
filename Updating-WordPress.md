@@ -18,6 +18,9 @@ This example assumes you are updating to version 1.0.0:
 
     cd /chap-press/public
     wp cli update
+
+On server, backup database if space available:
+    
     wp db export /tmp/wp-$(date +"%Y%m%d_%H%M%S").sql
 
    **Duplicate** the `public` directory to your computer. Just in case something happens in the upgrade process WordPress can be restored.
