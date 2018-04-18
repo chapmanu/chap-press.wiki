@@ -29,7 +29,7 @@ This example assumes you are updating to version 1.0.0:
 
 Then run server and test that major functionality has not broken. 
 
-At this point, if everything works, commit the changes and push to Github: 
+If everything works, commit the changes and push to Github: 
 
     git commit -am "Updates WordPress core to latest version."
     git push origin wp-update-1.0.0
