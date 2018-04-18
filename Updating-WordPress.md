@@ -34,12 +34,28 @@ At this point, if everything works, commit the changes and push to Github:
     git commit -am "Updates WordPress core to latest version."
     git push origin wp-update-1.0.0
 
-### 4. Update WordPress core DB (If needed)
+### 4. Upgrade Plugins
+
+List plugins and available updates
+    wp plugin list
+Update plugin for example:    
+    wp plugin update blogger-importer
+
+If everything works, commit the changes and push to Github: 
+
+    git commit -am "Updates WordPress plugins to latest available version."
+    git push origin wp-update-1.0.0
+
+### 5. Update WordPress core DB (If needed)
 
     wp core update-db --dry-run
     wp core update-db
 
-### 5. Pull Request and Deploy
+**Alternate method:**
+
+On local server go to /wp-admin/network/upgrade.php. If notified that DB Upgrade is required, click 'Upgrade Network' button.
+
+### 6. Pull Request and Deploy
 
 #### Issue Pull Request
 
