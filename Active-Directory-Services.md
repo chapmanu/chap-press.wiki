@@ -19,6 +19,15 @@ The plugin is not modified and contains the original source code. It is located 
 
 These **requirements** should already be default in the staging server.
 
+**Plugin Settings**
+
+**Domain controllers:** bind.chapman.edu  
+**Port:** 636  
+**Use encryption:** LDAPS  
+**Base DN:** dc=chapman,dc=edu  
+**Service account username:** smcbind400@chapman.edu  
+**Password:** (Ask IS&T or team member)
+
 **Features**
 - **Automatic user Creation**: users will be created in your WordPress instance after they have successful authenticated.
 - **Automatic user synchronization**: After a successful login a users WordPress profile will be automatically synchronized with his Active Directory account.
