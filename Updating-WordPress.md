@@ -39,9 +39,11 @@ If everything works, commit the changes and push to Github:
 
 ### 4. Upgrade Plugins
 
-List plugins and available updates
+List plugins and available updates:
+
     wp plugin list
-Update plugin for example:    
+Update example plugin:    
+    
     wp plugin update blogger-importer
 
 If everything works, commit the changes and push to Github: 
