@@ -7,7 +7,7 @@ The ChapPress project uses Capistrano to deploy Wordpress. It is linked to the `
 
 **Deploy to server**
 
-Deployment is automated with Capistrano. Run Capistrano from the root folder- /blogs.
+Deployment is automated with Capistrano. Run Capistrano from the root folder.
 
     # Deploys current checked out branch
     cap staging deploy
