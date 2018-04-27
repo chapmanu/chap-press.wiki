@@ -1,5 +1,3 @@
-### Wonolog Custom Log Plugin
-
 [Wonolog](https://github.com/inpsyde/Wonolog) is a monolog-based logging package for WordPress. Not to be used for the live site.
 
 In the Chappress repo, an mu-plugin was created to enable and bootstrap Wonolog.
