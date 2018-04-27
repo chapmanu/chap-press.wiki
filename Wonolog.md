@@ -21,7 +21,7 @@ Inpsyde\Wonolog\bootstrap();
 ### Logging
 
 Logging in Wonolog is done via a WordPress function: ```do_action()```  
-The main hook to use for the scope is 'wonolog.log'.  
+The main hook to use for the scope is `wonolog.log`.  
 [Docs](https://github.com/inpsyde/Wonolog/tree/master/doc)
 
 **Example:**  
@@ -53,7 +53,7 @@ In the `wp-config.php` file, using a log while running the WP CLI will display a
 
     PHP Fatal error:  Uncaught Error: Call to undefined function do_action() in the wp-config file 
 
-The wp-config.php is calling a WordPress function before WordPress has been loaded to define it. PHP will fail out with a fatal error.The log will work but the WP CLI error will persist.
+The `wp-config.php` is calling a WordPress function before WordPress has been loaded to define it. PHP will fail out with a fatal error. The log will work but the WP CLI error will persist.
  
  A temporary workaround to run the `wp cli` AND log in `wp-config.php`:  
  ```
