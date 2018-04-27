@@ -1,8 +1,5 @@
 [Wonolog](https://github.com/inpsyde/Wonolog) is a monolog-based logging package for WordPress. Not to be used for the live site.
 
-In the Chappress repo, an mu-plugin was created to enable and bootstrap Wonolog.
-`/wp-content/bootstrap-wonolog.php`  
-
 ### Configuration
 
 - Run `composer update` if package is not installed.
@@ -13,6 +10,9 @@ if (file_exists($autoload_path)) { require $autoload_path; }
 ```
 - MU plugin that, at least, contains this code:  
 `if ( defined( 'Inpsyde\Wonolog\LOG' ) ) { Inpsyde\Wonolog\bootstrap(); }`
+
+In the Chappress repo, an mu-plugin was created to enable and bootstrap Wonolog.  
+`/wp-content/bootstrap-wonolog.php`
 
 ### Logging
 
