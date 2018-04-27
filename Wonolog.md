@@ -6,27 +6,27 @@ In the Chappress repo, an mu-plugin was created to enable and bootstrap Wonolog.
 ### Configuration
 
 - Run `composer update` if package is not installed.
-- Ensure Composer autoload is loaded in wp-config.php or anytime before the 'muplugins_loaded' action is fired:
+- Ensure Composer autoload is loaded in `wp-config.php` or anytime before the 'muplugins_loaded' action is fired:
 ```
 $autoload_path = "/path/to/vendor/autoload.php";
 if (file_exists($autoload_path)) { require $autoload_path; }
 ```
-- MU plugin that, at least, contains this code:
-```
-if ( defined( 'Inpsyde\Wonolog\LOG' ) ) {
-Inpsyde\Wonolog\bootstrap();
-```
+- MU plugin that, at least, contains this code:  
+`if ( defined( 'Inpsyde\Wonolog\LOG' ) ) { Inpsyde\Wonolog\bootstrap(); }`
+
 ### Logging
 
-Logging in Wonolog is done via a WordPress function: ```do_action()```  
+The three steps described above are all that is necessary to have a working logging system that uses Monolog to write logs in a file.
+
+What is actually logged depends on the value of WP_DEBUG_LOG constant.
+When WP_DEBUG_LOG is set to true, Wonolog will log everything.
+
+Custom logging in Wonolog is done via a WordPress function: `do_action()`  
 The main hook to use for the scope is `wonolog.log`.  
 [Docs](https://github.com/inpsyde/Wonolog/tree/master/doc)
 
 **Example:**  
 `do_action( 'wonolog.log', 'Some event happened in ' . $_SERVER['SCRIPT_NAME'] );`
-
-What is actually logged depends on the value of WP_DEBUG_LOG constant.
-When WP_DEBUG_LOG is set to true, Wonolog will log everything.
 
 A log can be customized with more information.The most important ones being the channel and the level of the log event.
 
