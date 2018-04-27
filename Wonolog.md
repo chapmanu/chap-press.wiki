@@ -44,7 +44,7 @@ do_action( 'wonolog.log', [
 
 The default log path is set to `/wp-content/wonolog`. The `/wp-content` directory needs to be writeable by the server. 
 
-To change the log path, set this in the mu-plugin:
+To change the log path, set this in the mu-plugin:  
 `putenv( 'WONOLOG_DEFAULT_HANDLER_ROOT_DIR=/var/log/wonolog' );`
 
 ### Additional Notes
