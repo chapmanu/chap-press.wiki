@@ -122,5 +122,5 @@ Take a look at the `wp-config-sample.php` file, to see if any new settings have 
 **Resources**
 
 [WordPress Backups](https://codex.wordpress.org/WordPress_Backups)  
-[Updating Wordpress](https://codex.wordpress.org/Updating_WordPress)
+[Updating Wordpress](https://codex.wordpress.org/Updating_WordPress)  
 [Detailed Upgrade](https://codex.wordpress.org/Upgrading_WordPress_Extended)
