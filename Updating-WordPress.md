@@ -74,7 +74,8 @@ Always deploy to staging before production and test in browser. If you are relea
 
 After deploying, update the core db on staging if required (Step #5)
 
-At this point the update should be **finished**.  
+At this point the update should be **finished**.
+
 **Verify** the update at the staging server:  
 https://chappress-staging.chapman.edu/wp-admin/about.php
 
