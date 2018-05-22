@@ -1,5 +1,5 @@
 ## Overview
-A guide to follow when a new WordPress update is available. These manual instructions for upgrading WordPress are based on the chap-press developer setup. See the [Chap-Press README](https://github.com/chapmanu/chap-press)  for more info.
+Manual instructions for upgrading WordPress and plugins based on the chap-press developer setup. See the [Chap-Press README](https://github.com/chapmanu/chap-press)  for more info.
 
 ## Update Checklist
 
@@ -16,7 +16,6 @@ This example assumes you are updating to version 1.0.0:
 
 ### 2. Update WP-CLI and Backup
 
-    cd /chap-press/public
     wp cli update
 
 On server, backup database if space available:
@@ -76,7 +75,8 @@ Always deploy to staging before production and test in browser. If you are relea
 After deploying, update the core db on staging if required (Step #5)
 
 At this point the update should be **finished**.  
-**Verify** the update at the staging server: `https://chappress-staging.chapman.edu/wp-admin/`
+**Verify** the update at the staging server:  
+https://chappress-staging.chapman.edu/wp-admin/about.php
 
 ***
 
