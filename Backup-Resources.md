@@ -1,5 +1,3 @@
-## Backup Resources
-
 There are two parts to backing up your WordPress site: **Database** and **Files**.
 
 Before you get started, it's a good idea to back up your WordPress directory. This means if there are any issues you can restore your website. 
